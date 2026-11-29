@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/banner.png" alt="Vigilo - Predictive AI Pedestrian Crowd Intelligence & Flow Management" width="100%" />
+<img src="https://raw.githubusercontent.com/vigilo-hq/.github/main/profile/banner.png" alt="Vigilo - Predictive AI Pedestrian Crowd Intelligence & Flow Management" width="100%" />
 
 <br/>
 
