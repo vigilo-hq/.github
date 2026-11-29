@@ -12,6 +12,7 @@
 
 [![Vigilo Edge API](https://img.shields.io/badge/vigilo--edge--api-YOLOv8%20%7C%20FastAPI%20%7C%20CUDA-0C1014?style=for-the-badge&logo=fastapi&logoColor=4C8F91)](https://github.com/vigilo-hq/vigilo-edge-api)
 [![Vigilo Geo Server](https://img.shields.io/badge/vigilo--geo--server-Geofence%20%7C%20Redis%20%7C%20MediaMTX-0C1014?style=for-the-badge&logo=redis&logoColor=6BB8A5)](https://github.com/vigilo-hq/vigilo-geo-server)
+[![Vigilo AI Models](https://img.shields.io/badge/vigilo--ai--models-YOLOv8%20%7C%20PyTorch%20%7C%20Scikit--Learn-0C1014?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)](https://github.com/vigilo-hq/vigilo-ai-models)
 [![Vigilo User App](https://img.shields.io/badge/vigilo--user--app-Android%20%7C%20Compose%20%7C%20Material%203-0C1014?style=for-the-badge&logo=android&logoColor=4ADE80)](https://github.com/vigilo-hq/vigilo-user-app)
 [![Vigilo Web Interface](https://img.shields.io/badge/vigilo--user--interface-Next.js%20%7C%20Turbopack-0C1014?style=for-the-badge&logo=nextdotjs&logoColor=E2E8F0)](https://github.com/vigilo-hq/vigilo-user-interface)
 [![Vigilo Admin](https://img.shields.io/badge/vigilo--admin--interface-React%20%7C%20Vite%20%7C%20Tailwind-0C1014?style=for-the-badge&logo=react&logoColor=38BDF8)](https://github.com/vigilo-hq/vigilo-admin-interface)
