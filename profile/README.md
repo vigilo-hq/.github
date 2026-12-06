@@ -1,5 +1,3 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/17dc2e3a-c72a-435e-bf8c-3a543dfe89dc" /><div align="center">
-
 <img src="https://raw.githubusercontent.com/vigilo-hq/.github/main/profile/banner.png" alt="Vigilo - Predictive AI Pedestrian Crowd Intelligence & Flow Management" width="100%" />
 
 <br/>
