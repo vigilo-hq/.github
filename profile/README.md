@@ -46,7 +46,7 @@
                      </a>
               </td>
               <td align="center" style="padding: 10px 20px;">
-                     <a href="https://github.com/anushkadas-coder">
+                     <a href="https://github.com/nushsys">
                             <img src="https://github.com/anushkadas-coder.png?size=160" width="110" height="110" alt="anushkadas-coder" style="border-radius: 50%; border: 3px solid #16A34A;" />
                      </a>
                      <br />
