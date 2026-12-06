@@ -47,13 +47,13 @@
               </td>
               <td align="center" style="padding: 10px 20px;">
                      <a href="https://github.com/nushsys">
-                            <img src="https://github.com/anushkadas-coder.png?size=160" width="110" height="110" alt="anushkadas-coder" style="border-radius: 50%; border: 3px solid #16A34A;" />
+                            <img src="https://github.com/nushsys.png?size=160" width="110" height="110" alt="nushsys" style="border-radius: 50%; border: 3px solid #16A34A;" />
                      </a>
                      <br />
-                     <a href="https://github.com/anushkadas-coder"><strong>@anushkadas-coder</strong></a>
+                     <a href="https://github.com/nushsys"><strong>@anushkadas-coder</strong></a>
                      <br />
-                     <a href="https://github.com/anushkadas-coder">
-                            <img src="https://img.shields.io/badge/Follow-anushkadas--coder-16A34A?style=for-the-badge&logo=github" alt="Follow anushkadas-coder" />
+                     <a href="https://github.com/nushsys">
+                            <img src="https://img.shields.io/badge/Follow-nushsys-16A34A?style=for-the-badge&logo=github" alt="Follow anushkadas-coder" />
                      </a>
               </td>
               <td align="center" style="padding: 10px 20px;">
