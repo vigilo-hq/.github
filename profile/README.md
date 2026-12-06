@@ -1,4 +1,4 @@
-<div align="center">
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/17dc2e3a-c72a-435e-bf8c-3a543dfe89dc" /><div align="center">
 
 <img src="https://raw.githubusercontent.com/vigilo-hq/.github/main/profile/banner.png" alt="Vigilo - Predictive AI Pedestrian Crowd Intelligence & Flow Management" width="100%" />
 
@@ -50,7 +50,7 @@
                             <img src="https://github.com/nushsys.png?size=160" width="110" height="110" alt="nushsys" style="border-radius: 50%; border: 3px solid #16A34A;" />
                      </a>
                      <br />
-                     <a href="https://github.com/nushsys"><strong>@anushkadas-coder</strong></a>
+                     <a href="https://github.com/nushsys"><strong>@nushsys</strong></a>
                      <br />
                      <a href="https://github.com/nushsys">
                             <img src="https://img.shields.io/badge/Follow-nushsys-16A34A?style=for-the-badge&logo=github" alt="Follow anushkadas-coder" />
